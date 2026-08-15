@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Aman 👋 
 
-<!--
-**AmanKumarSahu1912/AmanKumarSahu1912** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Java Backend Developer | Spring Boot | Microservices | Banking Domain**
 
-Here are some ideas to get you started:
+I am a Software Engineer at TCS with nearly 4 years of experience engineering scalable financial solutions and enterprise backend systems for major banking clients. Currently expanding my expertise in event-driven architectures and containerization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tech Stack
+*   **Core:** Java 8+, Spring Boot, Hibernate / Spring Data JPA
+*   **Architecture:** Microservices, REST APIs, Apache Kafka
+*   **Database:** Oracle SQL, PostgreSQL
+*   **DevOps & Tools:** Docker, CI/CD (Jenkins/GitHub Actions), Git
+
+### 📈 Current Upskilling Focus (1-Month Sprint)
+*   Implementing event-driven messaging with Apache Kafka
+*   Containerizing legacy Spring Boot apps with Docker
+*   Mastering core DSA (Arrays, Strings, Two Pointers, Trees) for algorithmic efficiency
+
+📫 **Reach me at:** rishuaman1912@gmail.com | [LinkedIn Profile](www.linkedin.com/in/amansahu1912)
